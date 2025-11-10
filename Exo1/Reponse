@@ -1,0 +1,5 @@
+1.2-Le programme m'affiche que jr1 et jr2 sont différents car ce que le programme compare est la références des 2 objets non pas la valeur référencé.
+
+1.3-La méthode equals() compare la références des deux objects non pas les valeurs référencés.
+
+
