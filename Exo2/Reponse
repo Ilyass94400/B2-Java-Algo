@@ -1,0 +1,21 @@
+1.5- Voici l'implémentation de la méthode equals() : 
+
+public boolean equals(Object obj) {
+		if (this == obj) {
+			return true;
+		}
+		if (obj == null || getClass() != obj.getClass()) { //vérifie si les objets comparés sont de la meme classe
+			return false;
+		}
+		Joueur autreJoueur = (Joueur) obj;	//objet generique
+		
+		return this.numero == autreJoueur.numero;	//comparaison des valeurs référencés des objets
+	}
+
+1.6- Suite à la compilation et l'exécution du programme, le résultat affiché pour jr1 == jr2 est que les deux objets sont différents car 
+le programme compare la référence des objets, pas les valeurs référencés.
+
+1.7- Suite à la compilation et l'exécution du programme, le résultat affiché, pour jr1.equals(jr2), est que les deux objets sont identiques
+car le programme compare bien les valeurs référencés grâce à la méthode equals().
+
+  
